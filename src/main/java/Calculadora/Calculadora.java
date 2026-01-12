@@ -509,7 +509,7 @@ public class Calculadora extends javax.swing.JFrame {
     }//GEN-LAST:event_btn7MouseClicked
 
     private void btn7ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn7ActionPerformed
-        // TODO add your handling code here:
+this.pantalla.setText(this.pantalla.getText()+"7");
     }//GEN-LAST:event_btn7ActionPerformed
 
     private void btn8ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn8ActionPerformed
